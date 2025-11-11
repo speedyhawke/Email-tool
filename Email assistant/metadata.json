@@ -1,0 +1,5 @@
+{
+  "name": "AI Email Assistant",
+  "description": "An AI-powered agent that helps users automatically draft professional and context-aware responses to customer emails, with options to adjust the tone of the generated reply.",
+  "requestFramePermissions": []
+}
